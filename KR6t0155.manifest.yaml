@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0155/v1
+canonical_location: https://kanripo.org/bkk/KR6t0155/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0155_001.yaml, hash: 'sha256:8b4e83927d571b5e3b3b10781ccb2532202203f394b2e3c4841174f2e6dda1d9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0155_001.markers.yaml, hash: 'sha256:0f191fccbc56aa202ef614f5009ee59d204e9d01d0e8c997a0561cbdf114c909'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6005
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0155_T_001-0730b04.h.1
+    span:
+    - body
+    - 0
+    - 6005
+  label: 眞言名目
+  type: section
+  level: 2
+metadata:
+  title: 眞言名目
+  identifiers:
+    krp: KR6t0155
+    canon: T
+    vol: '77'
+    'no': '2449'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0155.xml
+  edition:
+    short: bkk
+hash: sha256:059c4185e8f8f8a3039766d1f194777754e158e31d24982f1dc0db88e5fcc213
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
